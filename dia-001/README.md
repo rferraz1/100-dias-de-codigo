@@ -1,19 +1,21 @@
-# Dia 001 — FizzBuzz com contagem de múltiplos
+🇧🇷 [Leia em português](README.pt-BR.md)
 
-## Enunciado
+# Day 001 — FizzBuzz with multiple counting
 
-Escreva uma função que recebe um número `n` e imprime os números de 1 até `n`, substituindo:
+## Problem statement
 
-- múltiplos de 3 por `"Fizz"`
-- múltiplos de 5 por `"Buzz"`
-- múltiplos de 3 e 5 por `"FizzBuzz"`
+Write a function that takes a number `n` and prints the numbers from 1 to `n`, replacing:
 
-No final, retorne quantos `"Fizz"`, `"Buzz"` e `"FizzBuzz"` foram impressos.
+- multiples of 3 with `"Fizz"`
+- multiples of 5 with `"Buzz"`
+- multiples of 3 and 5 with `"FizzBuzz"`
 
-## Raciocínio
+At the end, return how many `"Fizz"`, `"Buzz"`, and `"FizzBuzz"` were printed.
 
-O clássico FizzBuzz testa se a lógica condicional básica está sólida, mas a parte interessante aqui é a contagem: em vez de só imprimir, preciso acumular estado (contadores) enquanto itero. A ordem dos `if` importa — checar `n % 15` primeiro (ou `n % 3 and n % 5`) evita que o caso combinado caia acidentalmente no `Fizz` ou `Buzz` isolado.
+## Reasoning
 
-## Solução (Python)
+The classic FizzBuzz tests whether basic conditional logic is solid, but the interesting part here is the counting: instead of just printing, I need to accumulate state (counters) while iterating. The order of the `if` statements matters — checking `n % 15` first (or `n % 3 and n % 5`) avoids the combined case accidentally falling into the isolated `Fizz` or `Buzz` branch.
 
-Ver [`solucao.py`](./solucao.py).
+## Solution (Python)
+
+See [`solution.py`](./solution.py).
